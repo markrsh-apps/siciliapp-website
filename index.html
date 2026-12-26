@@ -6,14 +6,14 @@
   <title>Siciliapp – Learn Sicilian with Flashcards on iPhone</title>
   <meta name="description" content="Learn Sicilian, not Italian. Siciliapp is an iPhone flashcard app: hand-written cards, spaced repetition, five decks free. No account, no subscription.">
   <meta name="robots" content="index,follow">
-  <link rel="canonical" href="https://markrsh-apps.github.io/siciliapp-website/">
+  <link rel="canonical" href="https://siciliapp.markrsh.com/">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Siciliapp">
   <meta property="og:title" content="Siciliapp – Learn Sicilian, not Italian">
   <meta property="og:description" content="Hand-written Sicilian flashcards with spaced repetition. Five decks free, study offline, one payment and no subscription.">
-  <meta property="og:url" content="https://markrsh-apps.github.io/siciliapp-website/">
-  <meta property="og:image" content="https://markrsh-apps.github.io/siciliapp-website/og-image.png">
+  <meta property="og:url" content="https://siciliapp.markrsh.com/">
+  <meta property="og:image" content="https://siciliapp.markrsh.com/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="The Siciliapp icon: a map of Sicily with the Messina area in yellow, on red">
@@ -22,7 +22,9 @@
 
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#D81E24" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#9E1519" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#8E1216" media="(prefers-color-scheme: dark)">
+
+  <meta name="apple-itunes-app" content="app-id=6758212224">
 
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
   <link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
@@ -34,69 +36,91 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="masthead">
-    <div class="wrap masthead__inner">
+  <header class="bar">
+    <div class="wrap">
       <a class="wordmark" href="./" aria-current="page" aria-label="Siciliapp home">Siciliapp</a>
-      <nav class="site-nav" aria-label="Main">
-        <ul>
-          <li><a href="privacy">Privacy</a></li>
-          <li><a href="terms">Terms</a></li>
-          <li><a href="support">Support</a></li>
-        </ul>
+      <nav aria-label="Main">
+        <a href="privacy">Privacy</a>
+        <a href="terms">Terms</a>
+        <a href="support">Support</a>
       </nav>
     </div>
   </header>
 
   <main id="main" tabindex="-1">
     <div class="wrap">
-      <section class="hero" aria-labelledby="pitch">
-        <p class="hero__wordmark" aria-hidden="true">Siciliapp</p>
-        <h1 id="pitch" class="hero__pitch">Learn Sicilian. Not Italian — <em>Sicilian</em>.</h1>
-        <p class="lede">Flashcards for the language your grandparents actually spoke.</p>
-        <ul class="points">
-          <li>Hand-written cards with Messina-area usage notes, and spaced repetition that brings each word back just before you forget it.</li>
-          <li>Five decks free forever. One payment unlocks the rest — no subscription, no ads.</li>
-          <li>Works offline. No account, no sign-up, and your progress stays on your phone.</li>
-        </ul>
-        <!-- RELEASE DAY: replace the next line with Apple's "Download on the App Store" badge (self-hosted SVG, unmodified) linked to https://apps.apple.com/app/id6758212224, and add <meta name="apple-itunes-app" content="app-id=6758212224"> to this page's <head>. -->
-        <p class="store-line">For iPhone. Search “Siciliapp” on the App Store.</p>
+      <section class="hero">
+        <div class="hero__text">
+          <h1>Learn Sicilian. Not Italian — <em>Sicilian</em>.</h1>
+          <p class="lede">Flashcards for the language your grandparents actually spoke.</p>
+          <ul class="points">
+            <li>Hand-written cards with Messina-area usage notes, and spaced repetition that brings each word back just before you forget it.</li>
+            <li>Five decks free forever. One payment unlocks the rest — no subscription, no ads.</li>
+            <li>Works offline. No account, no sign-up, and your progress stays on your phone.</li>
+          </ul>
+          <div class="store">
+            <img src="apple-touch-icon.png" width="56" height="56" alt="">
+            <a class="badge" href="https://apps.apple.com/us/app/siciliapp-learn-sicilian/id6758212224?itscg=30200&amp;itsct=apps_box_link&amp;mttnsubad=6758212224">
+              <picture>
+                <source srcset="app-store-badge-white.svg" media="(prefers-color-scheme: dark)">
+                <img src="app-store-badge-black.svg" width="150" height="50" alt="Download on the App Store">
+              </picture>
+            </a>
+            <p>For iPhone</p>
+          </div>
+        </div>
+        <div class="flashcard">
+          <input class="flashcard__turn" type="checkbox" aria-label="Turn the card over">
+          <div class="flashcard__face flashcard__face--front">
+            <p class="eyebrow" lang="scn">Sicilianu</p>
+            <p class="flashcard__word" lang="scn">Bon jornu</p>
+            <p class="flashcard__hint">Tap to turn over</p>
+          </div>
+          <div class="flashcard__face flashcard__face--back">
+            <p class="eyebrow eyebrow--english">English</p>
+            <p class="flashcard__meaning">Good morning / Good day</p>
+            <p class="eyebrow eyebrow--quiet">Example</p>
+            <p class="flashcard__example" lang="scn">“Bon jornu, comu stati?”</p>
+            <p class="flashcard__gloss">Good morning, how are you?</p>
+            <div class="flashcard__note">
+              <p class="eyebrow eyebrow--quiet">Note</p>
+              <p>Bon is the usual written form before a masculine noun; Messina speech often pronounces jornu as jonnu; stati is polite or plural</p>
+            </div>
+          </div>
+        </div>
       </section>
-
       <h2 class="visually-hidden">Information</h2>
-      <ul class="cards">
-        <li>
-          <a class="card-link" href="privacy">
-            <span class="card-link__title">Privacy</span>
-            <span class="card-link__desc">What stays on your phone, and what a purchase check sends.</span>
-          </a>
-        </li>
-        <li>
-          <a class="card-link" href="terms">
-            <span class="card-link__title">Terms</span>
-            <span class="card-link__desc">The free decks, the Lifetime Unlock, refunds and your rights.</span>
-          </a>
-        </li>
-        <li>
-          <a class="card-link" href="support">
-            <span class="card-link__title">Support</span>
-            <span class="card-link__desc">Restore a purchase, get a refund, or email me.</span>
-          </a>
-        </li>
+      <ul class="card rows">
+        <li><a href="privacy"><b>Privacy</b><span>What stays on your phone, and what a purchase check sends.</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></a></li>
+        <li><a href="terms"><b>Terms</b><span>The free decks, the Lifetime Unlock, refunds and your rights.</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></a></li>
+        <li><a href="support"><b>Support</b><span>Restore a purchase, get a refund, or email me.</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></a></li>
       </ul>
+      <section class="questions" aria-labelledby="faq">
+        <h2 id="faq">Frequently asked questions</h2>
+        <div>
+          <div class="questions__item">
+            <h3>Is Sicilian available on Duolingo?</h3>
+            <p>No, Duolingo doesn't currently offer a Sicilian language course. While you can learn Italian on Duolingo, Sicilian is a distinct language with its own vocabulary, grammar and pronunciation.</p>
+            <p>Siciliapp is an alternative for anyone looking to learn Sicilian through simple, interactive flashcards covering everyday vocabulary and common expressions.</p>
+          </div>
+          <div class="questions__item">
+            <h3>What is the difference between Sicilian and Italian?</h3>
+            <p>Sicilian (sicilianu) and Italian (italiano) are both Romance languages that evolved from Latin. However, Sicilian developed independently of standard Italian and has been shaped by centuries of Greek, Arabic, Norman and Spanish influences.</p>
+            <p>While the two languages share some similarities, they differ significantly in vocabulary, grammar and pronunciation. Learning Italian can serve as a good foundation, but does not necessarily mean you will understand Sicilian.</p>
+          </div>
+          <div class="questions__item">
+            <h3>Are there different dialects of Sicilian?</h3>
+            <p>Yes! Sicilian has numerous regional dialects, with variations in vocabulary, pronunciation and expressions across Sicily. The way Sicilian is spoken in Palermo, Catania, Trapani or Messina can differ considerably, even between neighbouring towns.</p>
+            <p>Siciliapp focuses on the Messinese dialect of Sicilian, spoken in and around Messina in north-eastern Sicily. Many of the words and expressions you learn are also used elsewhere on the island, although local variations exist.</p>
+          </div>
+        </div>
+      </section>
     </div>
   </main>
 
-  <footer class="site-footer">
+  <footer class="foot">
     <div class="wrap">
-      <nav aria-label="Footer">
-        <ul>
-          <li><a href="./">Home</a></li>
-          <li><a href="privacy">Privacy</a></li>
-          <li><a href="terms">Terms</a></li>
-          <li><a href="support">Support</a></li>
-        </ul>
-      </nav>
-      <p><span class="nowrap">© 2026 Mark Robert Sindoni Houghton</span> <span class="nowrap"><span class="sep" aria-hidden="true">·</span>P.IVA 02779990221</span> <span class="nowrap"><span class="sep" aria-hidden="true">·</span><a href="mailto:markrsh.apps@gmail.com">markrsh.apps@gmail.com</a></span></p>
+      <p><span class="nowrap">© 2026 Mark Robert Sindoni Houghton</span> · <span class="nowrap">P.IVA 02779990221</span> · <a href="mailto:siciliapp@markrsh.com">siciliapp@markrsh.com</a></p>
       <p>This site sets no cookies and loads nothing from third parties.</p>
     </div>
   </footer>
