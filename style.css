@@ -66,8 +66,10 @@
   --sea-500: #1f5e8c;
   --shadow-sm: 0 1px 3px rgba(28,25,23,0.04);
   --shadow-xl: 0 10px 32px rgba(28,25,23,0.10);
+  --space-6: 24px;
   --space-16: 64px;
   --gutter-screen: 24px;
+  --radius-xs: 8px;
   --radius-pill: 9999px;
   --radius-card: 20px;
   --radius-flashcard: 24px;
@@ -177,15 +179,16 @@ main { flex: 1 0 auto; padding-block: var(--space-16); }
 .badge { display: block; text-decoration: none; }
 .badge img { width: auto; height: 50px; border-radius: 0; }
 
-/* The app's study card. A checkbox laid over it turns it, so no script is needed. */
+/* The app's study card. A checkbox laid over it turns it, so no script is needed.
+   The side facing away is also visibility: hidden, so screen readers don't read it. */
 .flashcard { position: relative; display: grid; perspective: 1000px; }
 .flashcard__turn { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
-.flashcard__face { grid-area: 1 / 1; min-height: 366px; display: flex; flex-direction: column; padding: 28px; background: var(--card); border-radius: var(--radius-flashcard); box-shadow: var(--shadow-xl); -webkit-backface-visibility: hidden; backface-visibility: hidden; transition: transform var(--dur-flip) var(--ease-spring); }
+.flashcard__face { grid-area: 1 / 1; min-height: 366px; display: flex; flex-direction: column; padding: 28px; background: var(--card); border-radius: var(--radius-flashcard); box-shadow: var(--shadow-xl); -webkit-backface-visibility: hidden; backface-visibility: hidden; transition: transform var(--dur-flip) var(--ease-spring), visibility var(--dur-flip) linear; }
 .flashcard__face--front { align-items: center; text-align: center; }
 .flashcard__face--front::before { content: ""; flex: 1; }
-.flashcard__face--back { transform: rotateY(180deg); }
-.flashcard__turn:checked ~ .flashcard__face--front { transform: rotateY(180deg); }
-.flashcard__turn:checked ~ .flashcard__face--back { transform: rotateY(360deg); }
+.flashcard__face--back { transform: rotateY(180deg); visibility: hidden; }
+.flashcard__turn:checked ~ .flashcard__face--front { transform: rotateY(180deg); visibility: hidden; }
+.flashcard__turn:checked ~ .flashcard__face--back { transform: rotateY(360deg); visibility: visible; }
 .flashcard__turn:focus-visible ~ .flashcard__face { outline: 3px solid var(--focus); outline-offset: 3px; }
 .flashcard__word { font: 800 40px/1.2 var(--font-sans); color: var(--ink); margin-top: 14px; }
 .flashcard__hint { flex: 1; display: flex; align-items: flex-end; font-size: 14px; color: var(--muted); }
