@@ -165,11 +165,14 @@ main { flex: 1 0 auto; padding-block: var(--space-16); }
 .hero { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 80px; align-items: center; }
 .hero__text { display: flex; flex-direction: column; gap: 20px; }
 .hero em { font-style: normal; color: var(--accent); }
+.arrow { width: 0.8em; height: 0.8em; vertical-align: -0.08em; }
 .lede { font-size: 20px; line-height: 1.5; color: var(--ink); }
 .points { padding-left: 1.15em; display: flex; flex-direction: column; gap: 10px; max-width: 34rem; }
 .points li::marker { color: var(--accent); }
-.store { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-top: 12px; color: var(--ink); font-weight: 700; line-height: 1.4; }
-.store img { width: 56px; height: 56px; border-radius: 13px; display: block; flex: none; }
+.store { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-top: 12px; }
+.store__icon { flex: none; }
+.store img { width: 50px; height: 50px; border-radius: 11px; display: block; }
+.store__text { color: var(--muted); font-size: 15px; line-height: 1.5; }
 /* Apple asks for 40px minimum height and clear space of a quarter of the badge height */
 .badge { display: block; text-decoration: none; }
 .badge img { width: auto; height: 50px; border-radius: 0; }
@@ -286,6 +289,10 @@ main { flex: 1 0 auto; padding-block: var(--space-16); }
 @media (max-width: 760px) {
   main { padding-block: 40px 48px; }
   .hero { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+  /* On phones the App Store link comes before the detail; the caption gets its own line */
+  .store { order: 1; margin-block: 4px 8px; gap: 14px 16px; }
+  .points { order: 2; }
+  .store__text { flex-basis: 100%; }
   .rows { margin-top: 40px; }
   .rows a { grid-template-columns: minmax(0, 1fr) 20px; gap: 2px 16px; padding: 16px 20px; }
   .rows b, .rows span { grid-column: 1; }
@@ -331,7 +338,7 @@ main { flex: 1 0 auto; padding-block: var(--space-16); }
   tr, .note, .contact, .faq details { break-inside: avoid; }
   .card, .note { box-shadow: none; border: 0.75pt solid #999; border-radius: 0; }
   .table { overflow: visible; }
-  main a[href^="http"]:not(.badge)::after { content: " <" attr(href) ">"; font-size: 0.85em; font-weight: 400; word-break: break-all; }
+  main a[href^="http"]:not(.badge):not(.store__icon)::after { content: " <" attr(href) ">"; font-size: 0.85em; font-weight: 400; word-break: break-all; }
   .faq summary::after { display: none; }
   .faq details::details-content { content-visibility: visible; display: block; }
 }
