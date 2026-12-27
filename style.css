@@ -338,7 +338,7 @@ main { flex: 1 0 auto; padding-block: var(--space-16); }
   tr, .note, .contact, .faq details { break-inside: avoid; }
   .card, .note { box-shadow: none; border: 0.75pt solid #999; border-radius: 0; }
   .table { overflow: visible; }
-  main a[href^="http"]:not(.badge):not(.store__icon)::after { content: " <" attr(href) ">"; font-size: 0.85em; font-weight: 400; word-break: break-all; }
+  main a[href^="http"]:not(.store a)::after { content: " <" attr(href) ">"; font-size: 0.85em; font-weight: 400; word-break: break-all; }
   .faq summary::after { display: none; }
   .faq details::details-content { content-visibility: visible; display: block; }
 }
