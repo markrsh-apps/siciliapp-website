@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Maintained by hand: when a page's content changes, update its lastmod. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://siciliapp.markrsh.com/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://siciliapp.markrsh.com/support</loc>
+    <lastmod>2026-09-24</lastmod>
+  </url>
+  <url>
+    <loc>https://siciliapp.markrsh.com/privacy</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://siciliapp.markrsh.com/terms</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+</urlset>
